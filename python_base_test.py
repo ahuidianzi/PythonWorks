@@ -63,4 +63,6 @@ data = [1.5,2.7,3.1,4.2,5.6]
 
 mean = np.mean(data)
 print("Mean:",mean)
+
+print("Test")
  
